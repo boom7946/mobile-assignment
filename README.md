@@ -1,3 +1,10 @@
+## Environment Setup
+
+1. Copy `.env.example` to `.env`
+2. Configure the API base URL.
+3. Run `flutter pub get`
+4. Run the application with `flutter run`.
+
 # Mobile Assignment
 
 You have up to 3 days to complete this assignment from the day you receive it.
